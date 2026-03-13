@@ -1,0 +1,1963 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "PDF-EPUB Editor",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg-white",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "NpSNL",
+          "x": 0,
+          "y": 56,
+          "name": "Panels Container",
+          "width": 1440,
+          "height": 844,
+          "fill": "#E8EAE8",
+          "effect": [
+            {
+              "type": "shadow",
+              "shadowType": "outer",
+              "color": "#00000018",
+              "offset": {
+                "x": 0,
+                "y": 3
+              },
+              "blur": 8
+            },
+            {
+              "type": "shadow",
+              "shadowType": "outer",
+              "color": "#00000010",
+              "offset": {
+                "x": 4,
+                "y": 0
+              },
+              "blur": 8
+            },
+            {
+              "type": "shadow",
+              "shadowType": "outer",
+              "color": "#00000010",
+              "offset": {
+                "x": -4,
+                "y": 0
+              },
+              "blur": 8
+            }
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Ptqq8",
+              "name": "PDF Panel",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "enabled": false,
+                "color": "#000000"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KQ695",
+                  "name": "PDF Label Bar",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$bg-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$divider"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kPZNq",
+                      "name": "labelText",
+                      "fill": "$text-secondary",
+                      "content": "Source",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EDPg0",
+                  "name": "PDF Overlay Wrapper",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#E8EAE8",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#00000018",
+                      "offset": {
+                        "x": 0,
+                        "y": 2
+                      },
+                      "blur": 8
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#00000010",
+                      "spread": 1
+                    }
+                  ],
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YEUQw",
+                      "x": 12,
+                      "y": -148,
+                      "name": "PDF Content",
+                      "width": 456,
+                      "height": 844,
+                      "fill": "#00000000",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JfZz6",
+                          "name": "Page 1",
+                          "width": "fill_container",
+                          "fill": "$bg-white",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000020",
+                              "offset": {
+                                "x": 0,
+                                "y": 2
+                              },
+                              "blur": 12
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#0000000A",
+                              "spread": 1
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            32,
+                            40
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dM4UX",
+                              "name": "para1",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "machinery, in addition to rich human resources—hardworking peasants, highly engineering skilled workers, and talented entrepreneurs who established the engineering goods industry. On the other hand, India faced a food shortage which even massive steel mills and heavy industries would not be able to offset. And Indian Hindu skilled workers were not traditionally as skilled as Pakistani Muslim skilled workers. India did have a slight edge in education, but it could have been overcome by Pakistanis with just a little hard work.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GPWQ3",
+                              "name": "para2",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Clearly, economically, but more significantly socially, Pakistan was far better placed to develop than India. But India has pushed ahead despite facing more severe social and economic problems than Pakistan. This is what has made me write this book.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "2IPiz",
+                              "name": "para3",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "I may be wrong in some or all of my suppositions. What I hope and expect is that this book will trigger a nationwide debate on the issues I have raised, at least among scholars and university professors and other intellectuals and intelligentsia.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Buui5",
+                              "name": "Signature Block",
+                              "width": "fill_container",
+                              "fill": "#00000000",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": 0,
+                                "fill": "#00000000"
+                              },
+                              "effect": {
+                                "type": "shadow",
+                                "shadowType": "outer",
+                                "enabled": false,
+                                "color": "#00000000"
+                              },
+                              "layout": "vertical",
+                              "gap": 2,
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UPUVW",
+                                  "name": "sigName",
+                                  "fill": "$text-primary",
+                                  "content": "Ghulam Kibria",
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "rW67x",
+                                  "name": "sigDate",
+                                  "fill": "$text-secondary",
+                                  "content": "15 April 1997",
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cHV9Y",
+                          "name": "Page 2",
+                          "width": "fill_container",
+                          "fill": "$bg-white",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000020",
+                              "offset": {
+                                "x": 0,
+                                "y": 2
+                              },
+                              "blur": 12
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#0000000A",
+                              "spread": 1
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 20,
+                          "padding": [
+                            32,
+                            40
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VfZQG",
+                              "name": "separator",
+                              "fill": {
+                                "type": "color",
+                                "color": "#000000",
+                                "enabled": false
+                              },
+                              "textGrowth": "fixed-width-height",
+                              "width": 373,
+                              "height": 1,
+                              "content": "....",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "i1HSQ",
+                              "name": "ackHeading",
+                              "fill": "$text-primary",
+                              "content": "ACKNOWLEDGEMENTS",
+                              "fontFamily": "Newsreader",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZWzfE",
+                              "name": "ackPara",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Writing a well documented book is a difficult task in a country with little tradition of scholarship, very little reading habit, and a dismally low literacy rate, and therefore very few libraries. Those few that are there, cannot boast of standard classics. Then there were personal limitations: a professional manager, a technologist, and an engineer is not trained to write books on political economy.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "F30xu",
+                              "name": "ackP2",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Notwithstanding these limitations, the reason for writing this was compelling, probably historic. I thank all those who provided books and other documents. Professor Karrar Hussain, Dr Mubarak Ali, Zamir Niazi, and Ahmad Maqsood Hamidee are some of the many.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Rm4zG",
+                              "name": "ackP3",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Then there are those who read the script and made important suggestions. Included in this category are Professor Karrar Hussain, Dr Manzoor Ahmad, S. S. Jafri, Dr Mubarak Ali, Salim Alvi, Arif Hasan, Tasnim Siddiqui, H. N. Akhtar, and Brigadier Noor Ahmad Husain.",
+                              "lineHeight": 1.65,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6g0lW",
+                      "x": 12,
+                      "y": 48,
+                      "name": "PDF Overlays",
+                      "width": 456,
+                      "height": 808,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "oglSv",
+                          "x": 32,
+                          "y": 420,
+                          "name": "Block 3 - Selected",
+                          "fill": "#1e33220f",
+                          "width": 376,
+                          "height": 126,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1.5,
+                            "fill": "#1e3322ff"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zXrm1",
+                          "x": 398,
+                          "y": 536,
+                          "name": "Marker 3",
+                          "width": 20,
+                          "height": 20,
+                          "fill": "#1e3322ff",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "v59mH",
+                              "name": "markerSelTxt",
+                              "fill": "#FFFFFF",
+                              "content": "3",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CuyMK",
+              "name": "Original Panel",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "enabled": false,
+                "color": "#000000"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ndFRL",
+                  "name": "Original Label",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$bg-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$divider"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bBSR7",
+                      "name": "labelTxt",
+                      "fill": "$text-secondary",
+                      "content": "Converted",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Hh9oa",
+                  "name": "Mid Inner",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#E8EAE8",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZM0ml",
+                      "x": 12,
+                      "y": -67,
+                      "name": "Original Content",
+                      "clip": true,
+                      "width": 456,
+                      "height": 960,
+                      "fill": "$bg-white",
+                      "effect": [
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#00000020",
+                          "offset": {
+                            "x": 0,
+                            "y": 2
+                          },
+                          "blur": 12
+                        },
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000000A",
+                          "spread": 1
+                        }
+                      ],
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": [
+                        32,
+                        40
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "G9xQd",
+                          "name": "p1a",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "machinery, in addition to rich human resources—hardworking peasants, highly engineering skilled workers, and talented entrepreneurs who established the engineering goods industry. On the other hand, India faced a food shortage which even massive steel mills and heavy industries would not be able to offset. And Indian Hindu skilled workers were not traditionally as skilled as Pakistani Muslim skilled workers. India did have a slight edge in education, but it could have been overcome by Pakistanis with just a little hard work.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kjxCz",
+                          "name": "p2a",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Clearly, economically, but more significantly socially, Pakistan was far better placed to develop than India. But India has pushed ahead despite facing more severe social and economic problems than Pakistan. This is what has made me write this book.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rbN4j",
+                          "name": "p3a",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "I may be wrong in some or all of my suppositions. What I hope and expect is that this book will trigger a nationwide debate on the issues I have raised, at least among scholars and university professors and other intellectuals and intelligentsia.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vYIsZ",
+                          "name": "Signature Block",
+                          "fill": "#00000000",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 0,
+                            "fill": "#00000000"
+                          },
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "enabled": false,
+                            "color": "#00000000"
+                          },
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Jkpcn",
+                              "name": "sn",
+                              "fill": "$text-primary",
+                              "content": "Ghulam Kibria",
+                              "fontFamily": "Newsreader",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "w5a3B",
+                              "name": "sd",
+                              "fill": "$text-secondary",
+                              "content": "15 April 1997",
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "D19kE",
+                          "name": "separator",
+                          "fill": {
+                            "type": "color",
+                            "color": "#000000",
+                            "enabled": false
+                          },
+                          "textGrowth": "fixed-width-height",
+                          "width": 373,
+                          "height": 1,
+                          "content": "....",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8LeP3",
+                          "name": "ackH",
+                          "fill": "$text-primary",
+                          "content": "ACKNOWLEDGEMENTS",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "eXWfG",
+                          "name": "ackB",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Writing a well documented book is a difficult task in a country with little tradition of scholarship, very little reading habit, and a dismally low literacy rate, and therefore very few libraries. Those few that are there, cannot boast of standard classics. Then there were personal limitations: a professional manager, a technologist, and an engineer is not trained to write books on political economy.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R4HcN",
+                          "name": "ackP2m",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Notwithstanding these limitations, the reason for writing this was compelling, probably historic. I thank all those who provided books and other documents. Professor Karrar Hussain, Dr Mubarak Ali, Zamir Niazi, and Ahmad Maqsood Hamidee are some of the many.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ohYrH",
+                          "name": "ackP3m",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Then there are those who read the script and made important suggestions. Included in this category are Professor Karrar Hussain, Dr Manzoor Ahmad, S. S. Jafri, Dr Mubarak Ali, Salim Alvi, Arif Hasan, Tasnim Siddiqui, H. N. Akhtar, and Brigadier Noor Ahmad Husain.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5jMdG",
+                      "x": 43,
+                      "y": 600,
+                      "name": "Annotation Popup",
+                      "width": 395,
+                      "fill": "#FDFCFA",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#1e332240"
+                      },
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#00000010",
+                        "offset": {
+                          "x": 0,
+                          "y": 4
+                        },
+                        "blur": 12
+                      },
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OHqKZ",
+                          "name": "Popup Header",
+                          "width": "fill_container",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#1e332230"
+                          },
+                          "gap": 8,
+                          "padding": [
+                            8,
+                            12
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cqSpG",
+                              "name": "pTitle",
+                              "fill": "#1e3322ff",
+                              "content": "Annotation #3",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OgyTv",
+                          "name": "Popup Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wpcnI",
+                              "name": "Textarea",
+                              "width": "fill_container",
+                              "fill": "#FFFFFF",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": 1,
+                                "fill": "#1e332220"
+                              },
+                              "layout": "vertical",
+                              "padding": [
+                                8,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OJJ3c",
+                                  "name": "pTxtC",
+                                  "fill": "$text-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Outdent the name. Move the date onto a new line, as if it was the same paragraph though.",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "swIy1",
+                              "name": "newRow",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "N0ktK",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "trash-2",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$dot-coral"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "cdoGm",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "60DsW",
+                                      "fill": "#1e3322ff",
+                                      "cornerRadius": 3,
+                                      "padding": [
+                                        6,
+                                        14
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "W0WWs",
+                                          "fill": "#FFFFFF",
+                                          "content": "Save",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 11,
+                                          "fontWeight": "600"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "aeAqC",
+                                      "fill": "$bg-white",
+                                      "cornerRadius": 3,
+                                      "stroke": {
+                                        "align": "inside",
+                                        "thickness": 1,
+                                        "fill": "$divider"
+                                      },
+                                      "padding": [
+                                        6,
+                                        14
+                                      ],
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "QTgI8",
+                                          "fill": "$text-secondary",
+                                          "content": "Cancel",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 11,
+                                          "fontWeight": "500"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9b4XT",
+                      "x": 12,
+                      "y": -75,
+                      "name": "Mid Overlays",
+                      "clip": true,
+                      "width": 456,
+                      "height": 960,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "8wyaF",
+                          "x": 32,
+                          "y": 542,
+                          "name": "Selected Block BBox",
+                          "fill": "#1e33220f",
+                          "width": 395,
+                          "height": 129,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1.5,
+                            "fill": "#1e3322ff"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PclT6",
+                          "x": 417,
+                          "y": 661,
+                          "name": "Marker 3",
+                          "width": 20,
+                          "height": 20,
+                          "fill": "#1e3322ff",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JZG5n",
+                              "name": "m3txt",
+                              "fill": "#FFFFFF",
+                              "content": "3",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "spWQE",
+              "name": "Fixed Panel",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#00000000",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "enabled": false,
+                "color": "#000000"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "BHcB7",
+                  "name": "Fixed Label",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$bg-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$divider"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pAcCH",
+                      "name": "rLblTxt",
+                      "fill": "$text-secondary",
+                      "content": "Edited",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6Y3q2",
+                  "name": "Fixed Inner",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#E8EAE8",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#00000000"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "enabled": false,
+                    "color": "#000000"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2ZZKh",
+                      "x": 12,
+                      "y": -65,
+                      "name": "Fixed Content",
+                      "clip": true,
+                      "width": 456,
+                      "height": 960,
+                      "fill": "$bg-white",
+                      "effect": [
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#00000020",
+                          "offset": {
+                            "x": 0,
+                            "y": 2
+                          },
+                          "blur": 12
+                        },
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000000A",
+                          "spread": 1
+                        }
+                      ],
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": [
+                        32,
+                        40
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Kvzi1",
+                          "name": "rp1",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "machinery, in addition to rich human resources—hardworking peasants, highly engineering skilled workers, and talented entrepreneurs who established the engineering goods industry. On the other hand, India faced a food shortage which even massive steel mills and heavy industries would not be able to offset. And Indian Hindu skilled workers were not traditionally as skilled as Pakistani Muslim skilled workers. India did have a slight edge in education, but it could have been overcome by Pakistanis with just a little hard work.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N534K",
+                          "name": "rp2",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Clearly, economically, but more significantly socially, Pakistan was far better placed to develop than India. But India has pushed ahead despite facing more severe social and economic problems than Pakistan. This is what has made me write this book.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y15LO",
+                          "name": "rp3",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "I may be wrong in some or all of my suppositions. What I hope and expect is that this book will trigger a nationwide debate on the issues I have raised, at least among scholars and university professors and other intellectuals and intelligentsia.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FltaY",
+                          "name": "Signature Block",
+                          "fill": "#00000000",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 0,
+                            "fill": "#00000000"
+                          },
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "enabled": false,
+                            "color": "#00000000"
+                          },
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "x8LRv",
+                              "name": "rsn",
+                              "fill": "$text-primary",
+                              "content": "Ghulam Kibria",
+                              "fontFamily": "Newsreader",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "SRTFo",
+                              "name": "rsd",
+                              "fill": "$text-secondary",
+                              "content": "15 April 1997",
+                              "fontFamily": "Newsreader",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "HWwrx",
+                          "name": "separator",
+                          "fill": {
+                            "type": "color",
+                            "color": "#000000",
+                            "enabled": false
+                          },
+                          "textGrowth": "fixed-width-height",
+                          "width": 373,
+                          "height": 1,
+                          "content": "....",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gkw5Q",
+                          "name": "rackH",
+                          "fill": "$text-primary",
+                          "content": "ACKNOWLEDGEMENTS",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "EfCWE",
+                          "name": "rackB",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Writing a well documented book is a difficult task in a country with little tradition of scholarship, very little reading habit, and a dismally low literacy rate, and therefore very few libraries. Those few that are there, cannot boast of standard classics. Then there were personal limitations: a professional manager, a technologist, and an engineer is not trained to write books on political economy.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iB52B",
+                          "name": "ackP2r",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Notwithstanding these limitations, the reason for writing this was compelling, probably historic. I thank all those who provided books and other documents. Professor Karrar Hussain, Dr Mubarak Ali, Zamir Niazi, and Ahmad Maqsood Hamidee are some of the many.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EmQ5t",
+                          "name": "ackP3r",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Then there are those who read the script and made important suggestions. Included in this category are Professor Karrar Hussain, Dr Manzoor Ahmad, S. S. Jafri, Dr Mubarak Ali, Salim Alvi, Arif Hasan, Tasnim Siddiqui, H. N. Akhtar, and Brigadier Noor Ahmad Husain.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WiJ8t",
+                      "x": 12,
+                      "y": -65,
+                      "name": "Fixed Overlays",
+                      "width": 456,
+                      "height": 960,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "JvyJn",
+                          "x": 32,
+                          "y": 529,
+                          "name": "Block 3 - Selected",
+                          "fill": "#1e33220f",
+                          "width": 392,
+                          "height": 132,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1.5,
+                            "fill": "#1e3322ff"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZUtRi",
+                          "x": 414,
+                          "y": 651,
+                          "name": "Marker 3",
+                          "width": 20,
+                          "height": 20,
+                          "fill": "#1e3322ff",
+                          "cornerRadius": 10,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2RwGW",
+                              "name": "mtxt",
+                              "fill": "#FFFFFF",
+                              "content": "3",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bnIjU",
+          "x": 0,
+          "y": 20,
+          "name": "Dropdown Overlay",
+          "width": 1440,
+          "height": 900,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Bz7vN",
+              "x": 31,
+              "y": 41,
+              "name": "Contents Dropdown Panel",
+              "clip": true,
+              "width": 280,
+              "fill": "$bg-white",
+              "cornerRadius": 10,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "$divider"
+              },
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#00000018",
+                  "offset": {
+                    "x": 0,
+                    "y": 8
+                  },
+                  "blur": 24
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0000000A",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 6
+                }
+              ],
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "XV6iT",
+                  "name": "Dropdown Header",
+                  "width": "fill_container",
+                  "fill": "#1E3322",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0,
+                    "fill": "#1E3322"
+                  },
+                  "padding": [
+                    14,
+                    18
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zi9Oq",
+                      "name": "headerTitle",
+                      "fill": "#FFFFFF",
+                      "content": "Table of Contents",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.3
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "PeSXM",
+                      "name": "headerClose",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "x",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KAr6W",
+                  "name": "TOC List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1Rcx4",
+                      "name": "TOC Item Active",
+                      "width": "fill_container",
+                      "fill": "#1E332218",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n3yym",
+                          "name": "item1Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h7vCa",
+                              "name": "item1Num",
+                              "fill": "#1E3322",
+                              "content": "1",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s8xmb",
+                              "name": "item1Title",
+                              "fill": "#1E3322",
+                              "content": "Introduction",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "dwZZI",
+                          "name": "item1Pg",
+                          "fill": "#1E3322",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HqrY5",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ub6Zy",
+                          "name": "item2Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nh7KH",
+                              "name": "item2Num",
+                              "fill": "$text-secondary",
+                              "content": "2",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "B5Y0o",
+                              "name": "item2Title",
+                              "fill": "$text-primary",
+                              "content": "Background & Related Work",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "7CqMY",
+                          "name": "item2Pg",
+                          "fill": "$text-secondary",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kfrJ9",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vpwLC",
+                          "name": "item3Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YdBe2",
+                              "name": "item3Num",
+                              "fill": "$text-secondary",
+                              "content": "3",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "08OKH",
+                              "name": "item3Title",
+                              "fill": "$text-primary",
+                              "content": "Methodology",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "V8nE7",
+                          "name": "item3Pg",
+                          "fill": "$text-secondary",
+                          "content": "7",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ex0bp",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "2OVol",
+                          "name": "item4Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ppxmz",
+                              "name": "item4Num",
+                              "fill": "$text-secondary",
+                              "content": "4",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Igi99",
+                              "name": "item4Title",
+                              "fill": "$text-primary",
+                              "content": "Experimental Results",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "X9e4z",
+                          "name": "item4Pg",
+                          "fill": "$text-secondary",
+                          "content": "10",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sQVdz",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VPLTj",
+                          "name": "item5Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ICZm0",
+                              "name": "item5Num",
+                              "fill": "$text-secondary",
+                              "content": "5",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nL5Dn",
+                              "name": "item5Title",
+                              "fill": "$text-primary",
+                              "content": "Discussion",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "v9yfn",
+                          "name": "item5Pg",
+                          "fill": "$text-secondary",
+                          "content": "12",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Lgd6d",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "somuR",
+                          "name": "item6Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xNmNY",
+                              "name": "item6Num",
+                              "fill": "$text-secondary",
+                              "content": "6",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cHlYd",
+                              "name": "item6Title",
+                              "fill": "$text-primary",
+                              "content": "Conclusion & Future Work",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "iKufn",
+                          "name": "item6Pg",
+                          "fill": "$text-secondary",
+                          "content": "14",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jevH6",
+                      "name": "TOC Item",
+                      "width": "fill_container",
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S6jMc",
+                          "name": "item7Left",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QobTg",
+                              "name": "item7Num",
+                              "fill": "$text-secondary",
+                              "content": "7",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZFhKw",
+                              "name": "item7Title",
+                              "fill": "$text-primary",
+                              "content": "References",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "CfWla",
+                          "name": "item7Pg",
+                          "fill": "$text-secondary",
+                          "content": "15",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "98QgL",
+                  "name": "Dropdown Footer",
+                  "width": "fill_container",
+                  "fill": "$bg-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "top": 1
+                    },
+                    "fill": "$divider"
+                  },
+                  "padding": [
+                    10,
+                    18
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GqBz4",
+                      "name": "footerText",
+                      "fill": "$text-secondary",
+                      "content": "7 sections · 16 pages",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HO5p4",
+          "x": 0,
+          "y": 0,
+          "name": "Header Bar",
+          "width": 1440,
+          "height": 56,
+          "fill": "$header-bg",
+          "padding": [
+            0,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "bUBnk",
+              "name": "Header Left",
+              "height": "fill_container",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Fzp8r",
+                  "name": "Contents Dropdown",
+                  "fill": "#FFFFFF15",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0
+                  },
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q0Fqn",
+                      "name": "contentsLabel",
+                      "fill": "$header-text",
+                      "content": "Contents",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "auhXS",
+                      "name": "chevron1",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "chevron-down",
+                      "iconFontFamily": "lucide",
+                      "fill": "$header-text"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w8Uav",
+                  "name": "Annotations Dropdown",
+                  "fill": "#FFFFFF15",
+                  "cornerRadius": 20,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 0
+                  },
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "anyf0",
+                      "name": "annotationsLabel",
+                      "fill": "$header-text",
+                      "content": "Annotations",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "AU3yT",
+                      "name": "chevron2",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "chevron-down",
+                      "iconFontFamily": "lucide",
+                      "fill": "$header-text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1UnDr",
+              "name": "Header Right",
+              "height": "fill_container",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DCjef",
+                  "name": "pageIndicator",
+                  "fill": "$header-text",
+                  "content": "A Shattered Dream, Page 2 of 16",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0P5xZ",
+          "x": 468,
+          "y": 62,
+          "name": "Flow Arrow 1",
+          "width": 24,
+          "height": 24,
+          "fill": "$bg-surface",
+          "cornerRadius": 12,
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": {
+              "type": "color",
+              "color": "$divider",
+              "enabled": false
+            }
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "tC97S",
+              "name": "icon1",
+              "width": 14,
+              "height": 14,
+              "iconFontName": "chevron-right",
+              "iconFontFamily": "lucide",
+              "fill": "$text-secondary"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nUmMA",
+          "x": 948,
+          "y": 62,
+          "name": "Flow Arrow 2",
+          "width": 24,
+          "height": 24,
+          "fill": "$bg-surface",
+          "cornerRadius": 12,
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": {
+              "type": "color",
+              "color": "$divider",
+              "enabled": false
+            }
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "wqwxV",
+              "name": "icon2",
+              "width": 14,
+              "height": 14,
+              "iconFontName": "chevron-right",
+              "iconFontFamily": "lucide",
+              "fill": "$text-secondary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "annotation-bg": {
+      "type": "color",
+      "value": "#FAFBFA"
+    },
+    "bg-surface": {
+      "type": "color",
+      "value": "#F4F5F5"
+    },
+    "bg-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "divider": {
+      "type": "color",
+      "value": "#E2E4E2"
+    },
+    "dot-coral": {
+      "type": "color",
+      "value": "#E85D45"
+    },
+    "dot-gold": {
+      "type": "color",
+      "value": "#D4A020"
+    },
+    "dot-stone": {
+      "type": "color",
+      "value": "#808A80"
+    },
+    "header-bg": {
+      "type": "color",
+      "value": "#1E3322"
+    },
+    "header-text": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "panel-bg": {
+      "type": "color",
+      "value": "#FDFDFB"
+    },
+    "text-accent": {
+      "type": "color",
+      "value": "#2D6B3F"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#1E3322"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#6B7B6B"
+    }
+  }
+}
